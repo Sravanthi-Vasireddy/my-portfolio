@@ -1,19 +1,36 @@
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        base: "#06070d",
-        surface: "#0f1322",
-        stroke: "rgba(255, 255, 255, 0.12)"
+        background: "var(--background)",
+        foreground: "var(--foreground)",
+        primary: "#6366f1", // Indigo
+        secondary: "#a855f7", // Purple
+        accent: "#06b6d4", // Cyan
       },
-      boxShadow: {
-        glow: "0 0 0 1px rgba(255,255,255,0.05), 0 20px 60px rgba(53, 105, 255, 0.25)"
+      animation: {
+        'blob': 'blob 7s infinite',
+        'gradient': 'gradient 8s linear infinite',
+        'float': 'float 6s ease-in-out infinite',
       },
-      backgroundImage: {
-        "mesh-gradient":
-          "radial-gradient(circle at 15% 20%, rgba(96, 165, 250, 0.25), transparent 45%), radial-gradient(circle at 85% 15%, rgba(168, 85, 247, 0.22), transparent 40%), radial-gradient(circle at 80% 80%, rgba(20, 184, 166, 0.2), transparent 45%), radial-gradient(circle at 20% 80%, rgba(99, 102, 241, 0.2), transparent 45%)"
+      keyframes: {
+        blob: {
+          '0%': { transform: 'translate(0px, 0px) scale(1)' },
+          '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+          '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+          '100%': { transform: 'translate(0px, 0px) scale(1)' },
+        },
+        gradient: {
+          '0%, 100%': { backgroundPosition: '0% 50%' },
+          '50%': { backgroundPosition: '100% 50%' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-20px)' },
+        }
       }
     }
   },

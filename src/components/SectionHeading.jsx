@@ -1,25 +1,39 @@
 import { motion } from "framer-motion";
 
-function SectionHeading({ eyebrow, title, subtitle }) {
+export default function SectionHeading({ eyebrow, title, subtitle }) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.4 }}
-      transition={{ duration: 0.6, ease: "easeOut" }}
-      className="mb-10"
-    >
-      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-indigo-300/90">
+    <div className="mb-16 text-center md:mb-20">
+      <motion.span
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5 }}
+        className="text-gradient mb-3 block text-sm font-bold uppercase tracking-widest"
+      >
         {eyebrow}
-      </p>
-      <h2 className="animated-gradient-text text-3xl font-semibold md:text-4xl">{title}</h2>
-      {subtitle ? (
-        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-slate-300 md:text-base">
+      </motion.span>
+      
+      <motion.h2
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5, delay: 0.1 }}
+        className="mb-4 text-3xl font-extrabold text-foreground md:text-4xl lg:text-5xl"
+      >
+        {title}
+      </motion.h2>
+      
+      {subtitle && (
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="mx-auto max-w-2xl text-base text-foreground/60 md:text-lg"
+        >
           {subtitle}
-        </p>
-      ) : null}
-    </motion.div>
+        </motion.p>
+      )}
+    </div>
   );
 }
-
-export default SectionHeading;

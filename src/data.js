@@ -77,3 +77,5 @@ export const certifications = [
   "SecureSHE Ideathon",
   "TechVerse 2026 Hackathon"
 ];
+
+
