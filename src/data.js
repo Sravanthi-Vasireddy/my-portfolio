@@ -1,6 +1,6 @@
 export const profile = {
   name: "Vasireddy Sravanthi",
-  role: "Full Stack Developer | Aspiring SAP Engineer",
+  role: "Full Stack Developer",
   location: "Chennai, Tamil Nadu",
   email: "sravanthivasireddy26@gmail.com",
   phone: "+91 8074797062",
