@@ -5,7 +5,7 @@ export const profile = {
   email: "sravanthivasireddy26@gmail.com",
   phone: "+91 8074797062",
   summary:
-    "Computer Science undergraduate with strong foundations in programming, data structures, and enterprise application development. Skilled in Java, SQL, and full-stack development."
+    "Aspiring Technology Consultant with a strong foundation in full-stack development using React.js and Spring Boot, and a proven record of delivering impactful projects. Skilled in combining technical expertise with effective communication, teamwork, and problem-solving abilities. Passionate about leveraging technology to solve real-world business challenges and deliver client-focused solutions."
 };
 
 export const skillGroups = [
