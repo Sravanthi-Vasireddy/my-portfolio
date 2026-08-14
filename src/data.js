@@ -15,11 +15,11 @@ export const skillGroups = [
   },
   {
     title: "Web",
-    items: ["HTML", "CSS", "React", "FastAPI"]
+    items: ["HTML", "CSS", "React"]
   },
   {
     title: "Tools",
-    items: ["MySQL", "Firebase", "Git", "OpenCV", "Power BI"]
+    items: ["MySQL", "Firebase", "Git", "OpenCV", "Power BI","Google Colab"]
   },
   {
     title: "Concepts",
@@ -43,20 +43,24 @@ export const projects = [
     tech: ["ESP32", "Machine Learning", "Embedded Web"]
   },
   {
-    title: "Student Finance Tracker",
-    description:
-      "Implemented a lightweight personal finance tracker for students with categorization, analytics views, and streamlined expense workflows.",
-    points: ["Flask + SQLite backend", "Expense tracking + analytics"],
-    tech: ["Flask", "SQLite", "Python"]
-  }
-];
+    {
+  title: "Job Management System",
+  description:
+    "Developed a full-stack Job Management System enabling companies to post job openings and candidates to apply online.",
+  points: [
+    "Secure authentication + role-based access",
+    "Job posting + application tracking",
+    "REST API integration + responsive UI"
+  ],
+  tech: ["Java", "Spring Boot", "React.js", "MySQL"]
+}
 
 export const education = [
   {
     title: "B.Tech CSE",
     institution: "Vel Tech University",
     period: "2023 - Present",
-    detail: "CGPA: 9.17"
+    detail: "CGPA: 9.25"
   },
   {
     title: "Class 12 (Intermediate)",
@@ -75,7 +79,8 @@ export const education = [
 export const certifications = [
   "Tantraz 2026 Participation",
   "SecureSHE Ideathon",
-  "TechVerse 2026 Hackathon"
+  "TechVerse 2026 Hackathon",
+   "Participated as a Team Leader and was shortlisted among the Top 50 teams in the Smart India Hackathon 2025."
 ];
 
 
