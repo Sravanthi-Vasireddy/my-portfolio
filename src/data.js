@@ -43,7 +43,6 @@ export const projects = [
     tech: ["ESP32", "Machine Learning", "Embedded Web"]
   },
   {
-    {
   title: "Job Management System",
   description:
     "Developed a full-stack Job Management System enabling companies to post job openings and candidates to apply online.",
@@ -53,7 +52,7 @@ export const projects = [
     "REST API integration + responsive UI"
   ],
   tech: ["Java", "Spring Boot", "React.js", "MySQL"]
-}
+};
 
 export const education = [
   {
