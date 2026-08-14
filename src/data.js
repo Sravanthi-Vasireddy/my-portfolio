@@ -46,11 +46,7 @@ export const projects = [
   title: "Job Management System",
   description:
     "Developed a full-stack Job Management System enabling companies to post job openings and candidates to apply online.",
-  points: [
-    "Secure authentication + role-based access",
-    "Job posting + application tracking",
-    "REST API integration + responsive UI"
-  ],
+  points: ["Secure authentication + role-based access","Job posting + application tracking","REST API integration + responsive UI"]
   tech: ["Java", "Spring Boot", "React.js", "MySQL"]
 };
 
